@@ -40,7 +40,7 @@ Dark, premium AI-tool vibe. Inspired by the Dropalette reference: near-black bas
 
 ## Component Style
 - Buttons: gradient bg, no border radius beyond 12px, uppercase tracking
-- Input fields: dark glass bg, glowing border on focus (terracotta)
+- Input fields: dark glass bg, glowing border on focus (purple→blue)
 - Cards: `backdrop-blur`, subtle border, slight inner shadow
-- Prompt type pills: colored per type (terracotta=chat, olive=image, green=code)
+- Prompt type pills: colored per type (purple=chat, cyan=image, green=code)
 - Template cards: colorful left border accent

@@ -50,15 +50,15 @@ function TypingDemo() {
         <div className="w-3 h-3 rounded-full" style={{ background: "#ff5f57" }} />
         <div className="w-3 h-3 rounded-full" style={{ background: "#febc2e" }} />
         <div className="w-3 h-3 rounded-full" style={{ background: "#28c840" }} />
-        <span className="ml-2 text-xs" style={{ color: "#6b6b8a" }}>megaprompt — generator</span>
+        <span className="ml-2 text-xs" style={{ color: "#a89888" }}>megaprompt — generator</span>
       </div>
 
       <div className="p-5 space-y-4">
         {/* Input */}
         <div>
-          <div className="text-xs mb-2 uppercase tracking-widest" style={{ color: "#6b6b8a" }}>Your idea</div>
+          <div className="text-xs mb-2 uppercase tracking-widest" style={{ color: "#a89888" }}>Your idea</div>
           <div className="flex items-center gap-3 px-4 py-3 rounded-xl" style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)" }}>
-            <span className="text-sm" style={{ color: "#f0f0ff" }}>{item.raw}</span>
+            <span className="text-sm" style={{ color: "#f5efe6" }}>{item.raw}</span>
             <span className="ml-auto text-xs px-2 py-0.5 rounded-full" style={{ background: typeColors[idx], border: `1px solid ${typeBorders[idx]}`, color: typeBorders[idx] }}>{typeLabels[idx]}</span>
           </div>
         </div>
@@ -72,11 +72,11 @@ function TypingDemo() {
 
         {/* Output */}
         <div>
-          <div className="text-xs mb-2 uppercase tracking-widest" style={{ color: "#6b6b8a" }}>Generated</div>
+          <div className="text-xs mb-2 uppercase tracking-widest" style={{ color: "#a89888" }}>Generated</div>
           <div className="px-4 py-3 rounded-xl min-h-28 relative" style={{ background: "rgba(255,255,255,0.02)", border: `1px solid ${typeBorders[idx]}22` }}>
             <span className="text-xs leading-6 whitespace-pre-wrap" style={{ color: "#d4d4f0" }}>
               {displayed}
-              <span className="inline-block w-0.5 h-3.5 ml-0.5 align-middle animate-pulse" style={{ background: "#7c3aed" }} />
+              <span className="inline-block w-0.5 h-3.5 ml-0.5 align-middle animate-pulse" style={{ background: "#c17a5c" }} />
             </span>
           </div>
         </div>
@@ -90,8 +90,8 @@ function FeatureCard({ icon, title, desc, color, delay }: { icon: string; title:
   return (
     <div className="glass-card rounded-2xl p-6 fade-up" style={{ animationDelay: delay, borderTop: `2px solid ${color}` }}>
       <div className="text-3xl mb-3">{icon}</div>
-      <h3 className="font-semibold mb-2" style={{ fontFamily: "'Syne', sans-serif", color: "#f0f0ff" }}>{title}</h3>
-      <p className="text-sm leading-relaxed" style={{ color: "#6b6b8a" }}>{desc}</p>
+      <h3 className="font-semibold mb-2" style={{ fontFamily: "'Syne', sans-serif", color: "#f5efe6" }}>{title}</h3>
+      <p className="text-sm leading-relaxed" style={{ color: "#a89888" }}>{desc}</p>
     </div>
   );
 }
@@ -102,8 +102,8 @@ function Step({ n, title, desc, color }: { n: string; title: string; desc: strin
     <div className="flex gap-5">
       <div className="shrink-0 w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm" style={{ background: `${color}22`, border: `1px solid ${color}55`, color }}>{n}</div>
       <div>
-        <div className="font-semibold mb-1" style={{ color: "#f0f0ff" }}>{title}</div>
-        <p className="text-sm" style={{ color: "#6b6b8a" }}>{desc}</p>
+        <div className="font-semibold mb-1" style={{ color: "#f5efe6" }}>{title}</div>
+        <p className="text-sm" style={{ color: "#a89888" }}>{desc}</p>
       </div>
     </div>
   );
@@ -117,10 +117,10 @@ function ModeCard({ accent, badge, title, subtitle, bullets, icon }: { accent: s
         <span className="text-3xl">{icon}</span>
         <div>
           <div className="text-xs uppercase tracking-widest font-semibold mb-0.5" style={{ color: accent }}>{badge}</div>
-          <div className="font-bold" style={{ fontFamily: "'Syne', sans-serif", color: "#f0f0ff" }}>{title}</div>
+          <div className="font-bold" style={{ fontFamily: "'Syne', sans-serif", color: "#f5efe6" }}>{title}</div>
         </div>
       </div>
-      <p className="text-sm mb-5" style={{ color: "#6b6b8a" }}>{subtitle}</p>
+      <p className="text-sm mb-5" style={{ color: "#a89888" }}>{subtitle}</p>
       <ul className="space-y-2 flex-1">
         {bullets.map((b, i) => (
           <li key={i} className="flex items-start gap-2 text-sm" style={{ color: "#d4d4f0" }}>
@@ -138,10 +138,10 @@ function Testimonial({ quote, name, role, avatar }: { quote: string; name: strin
     <div className="glass-card rounded-2xl p-6">
       <p className="text-sm leading-relaxed mb-4" style={{ color: "#d4d4f0" }}>"{quote}"</p>
       <div className="flex items-center gap-3">
-        <div className="w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold" style={{ background: "linear-gradient(135deg, #7c3aed, #2563eb)" }}>{avatar}</div>
+        <div className="w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold" style={{ background: "linear-gradient(135deg, #c17a5c, #8a9a6b)" }}>{avatar}</div>
         <div>
-          <div className="text-sm font-semibold" style={{ color: "#f0f0ff" }}>{name}</div>
-          <div className="text-xs" style={{ color: "#6b6b8a" }}>{role}</div>
+          <div className="text-sm font-semibold" style={{ color: "#f5efe6" }}>{name}</div>
+          <div className="text-xs" style={{ color: "#a89888" }}>{role}</div>
         </div>
       </div>
     </div>
@@ -157,23 +157,23 @@ export default function Landing() {
   const goToApp = () => navigate(isLoggedIn ? "/app" : "/auth");
 
   return (
-    <div className="min-h-screen" style={{ background: "#07070d", color: "#f0f0ff" }}>
+    <div className="min-h-screen" style={{ background: "#1c1612", color: "#f5efe6" }}>
       <div className="spectrum-bar w-full" />
 
       {/* ─── NAV ─── */}
       <nav className="flex items-center justify-between px-6 py-4 max-w-6xl mx-auto sticky top-0 z-50" style={{ background: "rgba(7,7,13,0.85)", backdropFilter: "blur(16px)" }}>
         <span className="text-2xl cursor-pointer" style={{ fontFamily: "'Syne', sans-serif", fontWeight: 800 }} onClick={() => navigate("/")}>
-          <span className="gradient-text">Mega</span><span style={{ color: "#f0f0ff" }}>Prompt</span>
+          <span className="gradient-text">Mega</span><span style={{ color: "#f5efe6" }}>Prompt</span>
         </span>
         <div className="flex items-center gap-3">
-          <a href="#features" className="hidden md:block text-sm px-3 py-2 rounded-lg transition-all" style={{ color: "#6b6b8a" }}>Features</a>
-          <a href="#how" className="hidden md:block text-sm px-3 py-2 rounded-lg transition-all" style={{ color: "#6b6b8a" }}>How it works</a>
-          <a href="/pricing" className="hidden md:block text-sm px-3 py-2 rounded-lg transition-all" style={{ color: "#6b6b8a" }}>Pricing</a>
+          <a href="#features" className="hidden md:block text-sm px-3 py-2 rounded-lg transition-all" style={{ color: "#a89888" }}>Features</a>
+          <a href="#how" className="hidden md:block text-sm px-3 py-2 rounded-lg transition-all" style={{ color: "#a89888" }}>How it works</a>
+          <a href="/pricing" className="hidden md:block text-sm px-3 py-2 rounded-lg transition-all" style={{ color: "#a89888" }}>Pricing</a>
           {isLoggedIn ? (
             <button onClick={() => navigate("/app")} className="btn-gradient px-4 py-2 rounded-xl text-sm font-semibold">Open App →</button>
           ) : (
             <>
-              <button onClick={() => navigate("/auth")} className="text-sm px-4 py-2 rounded-xl" style={{ color: "#6b6b8a" }}>Sign In</button>
+              <button onClick={() => navigate("/auth")} className="text-sm px-4 py-2 rounded-xl" style={{ color: "#a89888" }}>Sign In</button>
               <button onClick={() => navigate("/auth")} className="btn-gradient px-4 py-2 rounded-xl text-sm font-semibold">Start Free →</button>
             </>
           )}
@@ -190,33 +190,33 @@ export default function Landing() {
             <h1 className="text-5xl md:text-6xl mb-6" style={{ fontFamily: "'Syne', sans-serif", fontWeight: 800, lineHeight: 1.1 }}>
               Turn rough ideas into<br />
               <span className="gradient-text">production-grade</span><br />
-              <span style={{ color: "#f0f0ff" }}>AI prompts.</span>
+              <span style={{ color: "#f5efe6" }}>AI prompts.</span>
             </h1>
-            <p className="text-lg mb-8 leading-relaxed" style={{ color: "#6b6b8a", maxWidth: "480px" }}>
+            <p className="text-lg mb-8 leading-relaxed" style={{ color: "#a89888", maxWidth: "480px" }}>
               MegaPrompt expands your one-liner into a richly detailed, structured prompt — for Claude, ChatGPT, Midjourney, or any AI tool. In seconds.
             </p>
             <div className="flex items-center gap-4 flex-wrap">
               <button onClick={goToApp} className="btn-gradient px-8 py-4 rounded-2xl text-base font-bold">
                 {isLoggedIn ? "Open Generator →" : "Start for Free →"}
               </button>
-              <a href="#how" className="flex items-center gap-2 text-sm font-medium" style={{ color: "#6b6b8a" }}>
+              <a href="#how" className="flex items-center gap-2 text-sm font-medium" style={{ color: "#a89888" }}>
                 See how it works <span>↓</span>
               </a>
             </div>
             <div className="flex items-center gap-6 mt-8">
               <div className="text-center">
                 <div className="text-2xl font-bold" style={{ fontFamily: "'Syne', sans-serif", color: "#c4b5fd" }}>1 free</div>
-                <div className="text-xs" style={{ color: "#6b6b8a" }}>prompt on signup</div>
+                <div className="text-xs" style={{ color: "#a89888" }}>prompt on signup</div>
               </div>
               <div className="w-px h-8" style={{ background: "rgba(255,255,255,0.08)" }} />
               <div className="text-center">
                 <div className="text-2xl font-bold" style={{ fontFamily: "'Syne', sans-serif", color: "#67e8f9" }}>3 modes</div>
-                <div className="text-xs" style={{ color: "#6b6b8a" }}>Chat · Image · Code</div>
+                <div className="text-xs" style={{ color: "#a89888" }}>Chat · Image · Code</div>
               </div>
               <div className="w-px h-8" style={{ background: "rgba(255,255,255,0.08)" }} />
               <div className="text-center">
                 <div className="text-2xl font-bold" style={{ fontFamily: "'Syne', sans-serif", color: "#6ee7b7" }}>No card</div>
-                <div className="text-xs" style={{ color: "#6b6b8a" }}>needed to start</div>
+                <div className="text-xs" style={{ color: "#a89888" }}>needed to start</div>
               </div>
             </div>
           </div>
@@ -234,12 +234,12 @@ export default function Landing() {
           <h2 className="text-4xl mb-4" style={{ fontFamily: "'Syne', sans-serif", fontWeight: 800 }}>
             Everything you need to <span className="gradient-text">prompt better</span>
           </h2>
-          <p className="text-lg max-w-xl mx-auto" style={{ color: "#6b6b8a" }}>
+          <p className="text-lg max-w-xl mx-auto" style={{ color: "#a89888" }}>
             Not just a text expander — a full prompt engineering pipeline.
           </p>
         </div>
         <div className="grid md:grid-cols-3 gap-5">
-          <FeatureCard icon="⬡" title="Claude v2.3 Mode" desc="Structured XML output with intent detection, completeness scoring, locale awareness, conflict detection, and an auto-repair loop." color="#7c3aed" delay="0s" />
+          <FeatureCard icon="⬡" title="Claude v2.3 Mode" desc="Structured XML output with intent detection, completeness scoring, locale awareness, conflict detection, and an auto-repair loop." color="#c17a5c" delay="0s" />
           <FeatureCard icon="✦" title="Generic LLM Mode" desc="Optimised prompts for ChatGPT, Gemini, Mistral, and more. Choose between Chat, Image generation, or Code gen." color="#06b6d4" delay="0.05s" />
           <FeatureCard icon="📊" title="Quality Scoring" desc="Every Claude prompt is scored across clarity, specificity, format, and completeness. See exactly what to improve." color="#10b981" delay="0.1s" />
           <FeatureCard icon="📋" title="Prompt History" desc="Every prompt you generate is saved to your account. Rate, search, copy, export, or delete them anytime." color="#f59e0b" delay="0.15s" />
@@ -254,11 +254,11 @@ export default function Landing() {
           <h2 className="text-4xl mb-4" style={{ fontFamily: "'Syne', sans-serif", fontWeight: 800 }}>
             Two modes. <span className="gradient-text">One tool.</span>
           </h2>
-          <p className="text-lg max-w-xl mx-auto" style={{ color: "#6b6b8a" }}>Pick the mode that fits your workflow.</p>
+          <p className="text-lg max-w-xl mx-auto" style={{ color: "#a89888" }}>Pick the mode that fits your workflow.</p>
         </div>
         <div className="grid md:grid-cols-2 gap-6">
           <ModeCard
-            accent="#7c3aed"
+            accent="#c17a5c"
             badge="Claude Mega Prompt · v2.3"
             icon="⬡"
             title="Structured XML Output"
@@ -296,10 +296,10 @@ export default function Landing() {
           <h2 className="text-4xl mb-4" style={{ fontFamily: "'Syne', sans-serif", fontWeight: 800 }}>
             How it <span className="gradient-text">works</span>
           </h2>
-          <p className="text-lg" style={{ color: "#6b6b8a" }}>Three steps from idea to production prompt.</p>
+          <p className="text-lg" style={{ color: "#a89888" }}>Three steps from idea to production prompt.</p>
         </div>
         <div className="space-y-10 max-w-xl mx-auto">
-          <Step n="1" color="#7c3aed" title="Create a free account" desc="Sign up with email and password — no credit card needed. You get 1 free mega prompt immediately." />
+          <Step n="1" color="#c17a5c" title="Create a free account" desc="Sign up with email and password — no credit card needed. You get 1 free mega prompt immediately." />
           <div className="ml-5 w-px h-6" style={{ background: "rgba(255,255,255,0.06)" }} />
           <Step n="2" color="#06b6d4" title="Type your rough idea" desc='Write anything — "a Socratic math tutor" or "REST API for a task app". As rough or detailed as you like.' />
           <div className="ml-5 w-px h-6" style={{ background: "rgba(255,255,255,0.06)" }} />
@@ -334,14 +334,14 @@ export default function Landing() {
           <h2 className="text-4xl mb-4" style={{ fontFamily: "'Syne', sans-serif", fontWeight: 800 }}>
             Start generating better prompts <span className="gradient-text">today</span>
           </h2>
-          <p className="text-lg mb-8" style={{ color: "#6b6b8a" }}>
+          <p className="text-lg mb-8" style={{ color: "#a89888" }}>
             Free account. 1 mega prompt on us. No credit card.
           </p>
           <div className="flex items-center justify-center gap-4 flex-wrap">
             <button onClick={goToApp} className="btn-gradient px-10 py-4 rounded-2xl text-base font-bold">
               {isLoggedIn ? "Open Generator →" : "Create Free Account →"}
             </button>
-            <a href="/pricing" className="px-6 py-4 rounded-2xl text-sm font-medium" style={{ background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", color: "#f0f0ff" }}>
+            <a href="/pricing" className="px-6 py-4 rounded-2xl text-sm font-medium" style={{ background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", color: "#f5efe6" }}>
               See pricing →
             </a>
           </div>
@@ -352,14 +352,14 @@ export default function Landing() {
       <footer className="py-10 px-6" style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}>
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
           <span className="text-xl" style={{ fontFamily: "'Syne', sans-serif", fontWeight: 800 }}>
-            <span className="gradient-text">Mega</span><span style={{ color: "#f0f0ff" }}>Prompt</span>
+            <span className="gradient-text">Mega</span><span style={{ color: "#f5efe6" }}>Prompt</span>
           </span>
-          <div className="flex items-center gap-6 text-sm" style={{ color: "#6b6b8a" }}>
-            <a href="/pricing" style={{ color: "#6b6b8a", textDecoration: "none" }}>Pricing</a>
-            <a href="/auth" style={{ color: "#6b6b8a", textDecoration: "none" }}>Sign Up</a>
-            <a href="/app" style={{ color: "#6b6b8a", textDecoration: "none" }}>Generator</a>
+          <div className="flex items-center gap-6 text-sm" style={{ color: "#a89888" }}>
+            <a href="/pricing" style={{ color: "#a89888", textDecoration: "none" }}>Pricing</a>
+            <a href="/auth" style={{ color: "#a89888", textDecoration: "none" }}>Sign Up</a>
+            <a href="/app" style={{ color: "#a89888", textDecoration: "none" }}>Generator</a>
           </div>
-          <span className="text-xs" style={{ color: "#6b6b8a" }}>Built with Claude AI · © 2025 MegaPrompt</span>
+          <span className="text-xs" style={{ color: "#a89888" }}>Built with Claude AI · © 2025 MegaPrompt</span>
         </div>
       </footer>
     </div>

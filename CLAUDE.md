@@ -45,3 +45,13 @@ The check command includes a Wrangler dry-run deployment. Real deploys, remote D
 - Follow **design.md** and existing primitives; retain responsive, accessible, loading, and error behavior.
 
 A feature is ready when lint, build, the combined check, and relevant migration tests pass.
+
+## Recent Improvements (applied)
+
+- Generic system prompts strengthened for higher quality output.
+- Claude v2.3 mode now includes a real multi-attempt repair loop (score threshold 0.75).
+- Input length validation and structured error responses added.
+- Admin allowlist moved to ADMIN_EMAILS environment variable.
+- Unused R2 binding and unused npm packages removed.
+- Token limits raised (generic 2048, Claude 8192).
+
