@@ -4,13 +4,14 @@
 Dark, premium AI-tool vibe. Inspired by the Dropalette reference: near-black base with vivid rainbow/gradient spectrum accents. Feels powerful, creative, slightly futuristic.
 
 ## Colors
-- Background: `#07070d` (near-black with a hint of indigo)
-- Surface cards: `#0f0f1a` with `rgba(255,255,255,0.04)` border
-- Gradient accent spectrum: `#ff3cac → #784ba0 → #2b86c5 → #00d2ff → #a8ff78 → #ffbe76`
-- Primary CTA: gradient from `#7c3aed` to `#2563eb`
-- Text primary: `#f0f0ff`
-- Text muted: `#6b6b8a`
-- Star rating: `#fbbf24`
+- Background: `#1c1612` (warm charcoal)
+- Surface cards: `#261e18`
+- Primary accent: `#c17a5c` (terracotta)
+- Secondary accent: `#8a9a6b` (muted olive)
+- Primary CTA: gradient from `#c17a5c` to `#a86b4f`
+- Text primary: `#f5efe6` (warm cream)
+- Text muted: `#a89888`
+- Star rating: `#d4a373`
 
 ## Typography
 - Display/Hero: `Syne` (Google Fonts) — bold, geometric, impactful
@@ -39,7 +40,7 @@ Dark, premium AI-tool vibe. Inspired by the Dropalette reference: near-black bas
 
 ## Component Style
 - Buttons: gradient bg, no border radius beyond 12px, uppercase tracking
-- Input fields: dark glass bg, glowing border on focus (purple→blue)
+- Input fields: dark glass bg, glowing border on focus (terracotta)
 - Cards: `backdrop-blur`, subtle border, slight inner shadow
-- Prompt type pills: colored per type (purple=chat, cyan=image, green=code)
+- Prompt type pills: colored per type (terracotta=chat, olive=image, green=code)
 - Template cards: colorful left border accent

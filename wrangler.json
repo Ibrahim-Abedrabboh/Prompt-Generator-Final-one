@@ -24,11 +24,5 @@
       "database_id": "4164e73c-ac7b-4677-8c8b-4893a8f27a7a",
       "migrations_dir": "src/api/migrations"
     }
-  ],
-  "r2_buckets": [
-    {
-      "bucket_name": "6ahqjaur6baj1eqyx7292qy37u83f3z9",
-      "binding": "BUCKET"
-    }
   ]
 }

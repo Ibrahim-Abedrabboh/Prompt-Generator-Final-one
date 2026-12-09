@@ -7,7 +7,8 @@ export const prompts = feature({
   consumable: true,
 });
 
-// Free: 1 prompt lifetime (no reset)
+// Free: 1 prompt. Current reset is yearly — product copy says "lifetime".
+// Align billing, UI, and README before launch (choose one contract).
 export const free = plan({
   id: "free",
   name: "Free",
@@ -16,7 +17,7 @@ export const free = plan({
     item({
       featureId: prompts.id,
       included: 1,
-      reset: { interval: "year" },
+      reset: { interval: "year" }, // Change to match intended lifetime vs yearly contract
     }),
   ],
 });
