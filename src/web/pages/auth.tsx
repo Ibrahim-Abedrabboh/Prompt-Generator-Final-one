@@ -33,89 +33,73 @@ export default function AuthPage() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col" style={{ background: "#1c1612" }}>
-      {/* Spectrum bar */}
-      <div className="spectrum-bar w-full" />
-
-      {/* Logo */}
+    <div className="min-h-screen flex flex-col" style={{ background: "#0c0a08" }}>
       <div className="flex justify-center pt-10 pb-6">
         <a href="/" className="text-2xl" style={{ fontFamily: "'Syne', sans-serif", fontWeight: 800, textDecoration: "none" }}>
           <span className="gradient-text">Mega</span><span style={{ color: "#f5efe6" }}>Prompt</span>
         </a>
       </div>
 
-      {/* Card */}
       <div className="flex-1 flex items-start justify-center px-4 pb-16">
         <div className="w-full max-w-md">
-          {/* Tab toggle */}
-          <div className="flex p-1 rounded-2xl mb-6" style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.07)" }}>
+          <div className="flex p-1 rounded-2xl mb-6" style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(212,160,83,0.15)" }}>
             {(["signin", "signup"] as AuthMode[]).map(m => (
-              <button key={m} onClick={() => { setMode(m); setError(""); }} className="flex-1 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200" style={mode === m ? { background: "linear-gradient(135deg, rgba(124,58,237,0.35), rgba(37,99,235,0.35))", color: "#c4b5fd", border: "1px solid rgba(124,58,237,0.4)" } : { color: "#a89888" }}>
+              <button key={m} onClick={() => { setMode(m); setError(""); }} className="flex-1 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200" style={mode === m ? { background: "rgba(212,160,83,0.2)", color: "#d4a053", border: "1px solid rgba(212,160,83,0.4)" } : { color: "#a89880" }}>
                 {m === "signin" ? "Sign In" : "Create Account"}
               </button>
             ))}
           </div>
 
-          <div className="glass-card rounded-2xl p-8" style={{ borderTop: "2px solid rgba(124,58,237,0.4)" }}>
-            <h1 className="text-2xl mb-1" style={{ fontFamily: "'Syne', sans-serif", fontWeight: 700, color: "#f5efe6" }}>
-              {mode === "signin" ? "Welcome back" : "Start for free"}
-            </h1>
-            <p className="text-sm mb-7" style={{ color: "#a89888" }}>
-              {mode === "signin" ? "Sign in to access your prompt history." : "Get 1 free mega prompt. No credit card needed."}
-            </p>
-
-            <div className="space-y-4">
-              {mode === "signup" && (
-                <div>
-                  <label className="block text-xs mb-1.5 uppercase tracking-widest" style={{ color: "#a89888" }}>Name</label>
-                  <input className="glow-input w-full rounded-xl px-4 py-3 text-sm" placeholder="Your name" value={name} onChange={e => setName(e.target.value)} />
-                </div>
-              )}
-              <div>
-                <label className="block text-xs mb-1.5 uppercase tracking-widest" style={{ color: "#a89888" }}>Email</label>
-                <input className="glow-input w-full rounded-xl px-4 py-3 text-sm" type="email" placeholder="you@example.com" value={email} onChange={e => setEmail(e.target.value)} onKeyDown={e => e.key === "Enter" && handle()} />
+          <div className="rounded-2xl p-6" style={{ background: "#16110c", border: "1px solid rgba(212,160,83,0.12)" }}>
+            {mode === "signup" && (
+              <div className="mb-4">
+                <label className="text-xs mb-1.5 block" style={{ color: "#a89880" }}>Name</label>
+                <input type="text" value={name} onChange={e => setName(e.target.value)} placeholder="Your name" className="glow-input w-full px-4 py-3 rounded-xl text-sm" />
               </div>
-              <div>
-                <label className="block text-xs mb-1.5 uppercase tracking-widest" style={{ color: "#a89888" }}>Password</label>
-                <input className="glow-input w-full rounded-xl px-4 py-3 text-sm" type="password" placeholder={mode === "signup" ? "Min 8 characters" : "Your password"} value={password} onChange={e => setPassword(e.target.value)} onKeyDown={e => e.key === "Enter" && handle()} />
-              </div>
+            )}
+            <div className="mb-4">
+              <label className="text-xs mb-1.5 block" style={{ color: "#a89880" }}>Email</label>
+              <input type="email" value={email} onChange={e => setEmail(e.target.value)} placeholder="you@example.com" className="glow-input w-full px-4 py-3 rounded-xl text-sm" />
+            </div>
+            <div className="mb-4">
+              <label className="text-xs mb-1.5 block" style={{ color: "#a89880" }}>Password</label>
+              <input type="password" value={password} onChange={e => setPassword(e.target.value)} placeholder="••••••••" className="glow-input w-full px-4 py-3 rounded-xl text-sm" onKeyDown={e => e.key === "Enter" && handle()} />
             </div>
 
             {error && (
-              <div className="mt-4 p-3 rounded-xl text-sm" style={{ background: "rgba(239,68,68,0.1)", border: "1px solid rgba(239,68,68,0.3)", color: "#fca5a5" }}>
+              <div className="mt-4 p-3 rounded-xl text-sm" style={{ background: "rgba(196,92,74,0.1)", border: "1px solid rgba(196,92,74,0.3)", color: "#f5a89a" }}>
                 ⚠ {error}
               </div>
             )}
 
             <button className="btn-gradient w-full mt-6 py-3.5 rounded-xl text-sm font-semibold" onClick={handle} disabled={loading || !email || !password}>
-              {loading ? <span className="shimmer-text">{mode === "signup" ? "Creating account..." : "Signing in..."}</span> : mode === "signup" ? "Create Free Account →" : "Sign In →"}
+              {loading ? <span>{mode === "signup" ? "Creating account..." : "Signing in..."}</span> : mode === "signup" ? "Create Free Account →" : "Sign In →"}
             </button>
 
-            {/* WhatsApp placeholder */}
             <div className="mt-4">
               <div className="flex items-center gap-3 my-4">
-                <div className="flex-1 h-px" style={{ background: "rgba(255,255,255,0.08)" }} />
-                <span className="text-xs" style={{ color: "#a89888" }}>or</span>
-                <div className="flex-1 h-px" style={{ background: "rgba(255,255,255,0.08)" }} />
+                <div className="flex-1 h-px" style={{ background: "rgba(212,160,83,0.1)" }} />
+                <span className="text-xs" style={{ color: "#a89880" }}>or</span>
+                <div className="flex-1 h-px" style={{ background: "rgba(212,160,83,0.1)" }} />
               </div>
-              <button disabled className="w-full py-3 rounded-xl text-sm font-medium flex items-center justify-center gap-2 cursor-not-allowed" style={{ background: "rgba(37,211,102,0.08)", border: "1px solid rgba(37,211,102,0.2)", color: "#a89888" }}>
-                <span style={{ fontSize: "16px" }}>📱</span>
+              <button disabled className="w-full py-3 rounded-xl text-sm font-medium flex items-center justify-center gap-2 cursor-not-allowed" style={{ background: "rgba(212,160,83,0.05)", border: "1px solid rgba(212,160,83,0.15)", color: "#a89880" }}>
+                <span>📱</span>
                 Continue with WhatsApp
-                <span className="text-xs px-1.5 py-0.5 rounded" style={{ background: "rgba(255,255,255,0.06)", color: "#a89888", fontSize: "10px" }}>Coming soon</span>
+                <span className="text-xs px-1.5 py-0.5 rounded" style={{ background: "rgba(255,255,255,0.06)", color: "#6b5e50", fontSize: "10px" }}>Coming soon</span>
               </button>
             </div>
 
             {mode === "signup" && (
-              <p className="text-xs text-center mt-5" style={{ color: "#a89888" }}>
+              <p className="text-xs text-center mt-5" style={{ color: "#a89880" }}>
                 By signing up, you agree to our Terms of Service.<br />
                 You get 1 free prompt. Upgrade anytime to generate more.
               </p>
             )}
           </div>
 
-          <p className="text-center text-sm mt-5" style={{ color: "#a89888" }}>
+          <p className="text-center text-sm mt-5" style={{ color: "#a89880" }}>
             {mode === "signin" ? "No account? " : "Already have one? "}
-            <button onClick={() => { setMode(mode === "signin" ? "signup" : "signin"); setError(""); }} className="underline" style={{ color: "#c4b5fd", background: "none", border: "none", cursor: "pointer" }}>
+            <button onClick={() => { setMode(mode === "signin" ? "signup" : "signin"); setError(""); }} className="underline" style={{ color: "#d4a053", background: "none", border: "none", cursor: "pointer" }}>
               {mode === "signin" ? "Create one free →" : "Sign in"}
             </button>
           </p>
